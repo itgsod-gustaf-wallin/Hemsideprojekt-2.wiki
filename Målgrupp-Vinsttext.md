@@ -1,0 +1,1 @@
+Tristrama är en mycket unik och älskvärd skola med tanke på dess nuvarande position och rykte lika mycket bland antällda, elever och föräldrarna och av bra anledning. Vi sitter just nu på en busshållplats. Det är inte många skolrektorer som kan erkänna det.
